@@ -4,6 +4,8 @@ For **WoW: Forever 1.60.1**. Type `/ep help` to read the guide in game. [Downloa
 
 [Start Here](#start-here) · [Categories](#categories) · [Chat](#chat-and-emotes) · [Actions](#actions) · [Customize](#customize-the-wheel) · [Pet Wheel](#pet-wheel) · [Target Markers](#target-markers) · [Slash Commands](#slash-commands)
 
+Click any screenshot to open it at full size.
+
 ## Start Here
 
 1. Type `/ep` to open Settings. Under **General → Controller Setup**, assign a **Wheel Keybind**. Hunters and Warlocks can also assign a **Pet Keybind**.
@@ -19,6 +21,10 @@ For **WoW: Forever 1.60.1**. Type `/ep help` to read the guide in game. [Downloa
 | Back or close | <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-b.png" alt="Xbox B" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-circle.png" alt="PlayStation Circle" width="25" height="25"> | Right-click the center |
 
 When the keybind legend is hidden, toggle it with <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-view.png" alt="Xbox View" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-touchpad.png" alt="PlayStation touchpad" width="25" height="25">. ConsolePort is optional.
+
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/06-help-start-here.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/06-help-start-here.png" alt="Start Here page of the in-game guide with wheel keybind instructions" width="251" height="260"></a>
+</p>
 
 ## Categories
 
@@ -36,6 +42,10 @@ When the keybind legend is hidden, toggle it with <img src="https://raw.githubus
 
 For a single list of pages, go to **Settings → Categories** and uncheck **Open on Category Wheel**. The main wheel starts on Favorites and lets you page through the categories directly, including Emotes and Voiced Emotes.
 
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/05-category-settings.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/05-category-settings.png" alt="Categories settings showing enabled and hidden Category Wheel shortcuts" width="251" height="260"></a>
+</p>
+
 ## Chat and Emotes
 
 1. Open **Settings → Entries**. Choose **Say Chat**, **Party Chat**, or **Emotes**.
@@ -46,6 +56,11 @@ For a single list of pages, go to **Settings → Categories** and uncheck **Open
 
 **Mouse** Click the Add button, then Save. Click the wheel entry to use it.
 
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/07-say-chat-wheel.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/07-say-chat-wheel.png" alt="Say Chat wheel with LFG nearby highlighted" width="214" height="225"></a>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/08-custom-chat-message.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/08-custom-chat-message.png" alt="Add custom message dialog with Name, Message, and Choose Icon controls" width="259" height="225"></a>
+</p>
+
 ## Actions
 
 In **Settings → Actions**, check a spell, item, or macro to add it. Tracked quest items and temporary abilities can appear automatically. With ConsolePort, you can also add spells and items from their **Options** menus.
@@ -53,6 +68,11 @@ In **Settings → Actions**, check a spell, item, or macro to add it. Tracked qu
 **Controller** <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-lb.png" alt="Xbox LB" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-l1.png" alt="PlayStation L1" width="25" height="25"> Open Actions from Categories · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-a.png" alt="Xbox A" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-cross.png" alt="PlayStation Cross" width="25" height="25"> Use the highlighted action
 
 **Mouse** Scroll up from Categories, then click the action.
+
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/01-actions-wheel.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/01-actions-wheel.png" alt="Actions Wheel with Greater Healing Potion highlighted and its WoW tooltip visible" width="287" height="225"></a>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/09-actions-settings.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/09-actions-settings.png" alt="Actions settings showing Abilities, Items, Macros, and the highest-rank filter" width="217" height="225"></a>
+</p>
 
 ## Customize the wheel
 
@@ -62,6 +82,16 @@ In **Entries**, choose a section. Use **Up** and **Down** to reorder an entry. U
 
 **Mouse** Right-click the entry to edit. Select a row and click Up or Down to move it.
 
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/10-customize-entry.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/10-customize-entry.png" alt="Customize Entry dialog with Say Chat and Favorites placement controls" width="156" height="225"></a>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/04-wow-icon-library.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/04-wow-icon-library.png" alt="WoW Icon Library open beside Customize Entry" width="317" height="225"></a>
+</p>
+
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/13-wheel-entry-list.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/13-wheel-entry-list.png" alt="Wheel Entry List with Say Chat selected" width="217" height="225"></a>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/12-wheel-customization.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/12-wheel-customization.png" alt="Customization tab with controller glyphs, wheel display, and position settings" width="217" height="225"></a>
+</p>
+
 ## Pet Wheel
 
 Hunters and Warlocks can open the Pet Wheel with their **Pet Keybind** while a living pet is summoned.
@@ -70,6 +100,11 @@ Hunters and Warlocks can open the Pet Wheel with their **Pet Keybind** while a l
 
 **Mouse** Left-click a command or right-click a supported ability to toggle autocast.
 
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/03-pet-wheel.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/03-pet-wheel.png" alt="Pet Wheel with Growl highlighted and its autocast tooltip visible" width="233" height="225"></a>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/11-pet-entries.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/11-pet-entries.png" alt="Pet section of the Wheel Entry List showing commands and autocast status" width="217" height="225"></a>
+</p>
+
 ## Target Markers
 
 Open **Target Marker** from Categories or Commands. Clear Mark clears your target’s marker, or your own when you have no target.
@@ -77,6 +112,10 @@ Open **Target Marker** from Categories or Commands. Clear Mark clears your targe
 **Controller** <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-a.png" alt="Xbox A" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-cross.png" alt="PlayStation Cross" width="25" height="25"> Mark target · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-y.png" alt="Xbox Y" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-triangle.png" alt="PlayStation Triangle" width="25" height="25"> Mark self · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-x.png" alt="Xbox X" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-square.png" alt="PlayStation Square" width="25" height="25"> Clear Mark
 
 **Mouse** Click a marker to apply it or click the center icon to clear it.
+
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/02-target-marker-wheel.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/02-target-marker-wheel.png" alt="Target Marker Wheel showing all eight markers and the Clear Mark icon in the center" width="176" height="260"></a>
+</p>
 
 ## Slash Commands
 
@@ -89,5 +128,9 @@ Open **Target Marker** from Categories or Commands. Clear Mark clears your targe
 | `/ep help`, `/ep scroll` | In-game guide |
 | `/ep reset` | Confirm a reset of entry icons, names, and text |
 | `/ep debug`, `/ep debug on`, `/ep debug off` | Check or change combat diagnostics |
+
+<p>
+<a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/14-help-slash-commands.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/14-help-slash-commands.png" alt="Slash Commands page of the in-game guide" width="251" height="260"></a>
+</p>
 
 Controller artwork is from World of Warcraft’s in-game controller atlases.

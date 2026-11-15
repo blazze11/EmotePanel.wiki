@@ -32,7 +32,9 @@ When the keybind legend is hidden, toggle it with <img src="https://raw.githubus
 | Target Marker | Raid markers such as Skull, Cross, and Star |
 | Player Interactions | Inspect, Trade, Follow, and group invites |
 
-**Emotes** and **Voiced Emotes** are off by default. Open **Settings → Categories** to swap one in. The wheel has room for eight categories.
+**Emotes** and **Voiced Emotes** are off by default on the Category Wheel. Open **Settings → Categories** to swap one in. The Category Wheel has room for eight shortcuts.
+
+For a single list of pages, go to **Settings → Categories** and uncheck **Open on Category Wheel**. The main wheel starts on Favorites and lets you page through the categories directly, including Emotes and Voiced Emotes.
 
 ## Chat and Emotes
 

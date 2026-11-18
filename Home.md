@@ -124,7 +124,7 @@ Open **Target Marker** from Categories or Commands. Clear Mark clears your targe
 
 Enable **Ping System** in Categories, then highlight a ping such as **On My Way**. Use the assigned wheel keybind in combat.
 
-**Controller** A/Cross pings your target. Y/Triangle pings yourself. B/Circle closes the wheel.
+**Controller** <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-a.png" alt="Xbox A" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-cross.png" alt="PlayStation Cross" width="25" height="25"> Ping your target · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-y.png" alt="Xbox Y" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-triangle.png" alt="PlayStation Triangle" width="25" height="25"> Ping yourself · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-b.png" alt="Xbox B" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-circle.png" alt="PlayStation Circle" width="25" height="25"> Close the wheel
 
 **Mouse** Left-click pings your target. Middle-click pings yourself. Right-click the center to close.
 
@@ -137,7 +137,7 @@ Open **Profiles** in Settings or type `/ep profiles`. Your character gets a full
 - **Export** lets you choose settings and entries to share. **Import** previews the selection before creating a named profile. Unchecked settings use defaults in the imported profile.
 - **Reset to Defaults** restores addon defaults for the active profile. Your other profiles and assigned WoW keys stay available.
 
-**Controller** Press A/Cross to open the dropdown, move with the D-pad, and press A/Cross to select. B/Circle backs out. Use D-pad left and right to collapse and expand import or export groups.
+**Controller** <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-a.png" alt="Xbox A" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-cross.png" alt="PlayStation Cross" width="25" height="25"> Open the dropdown or select a profile · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/dpad-up-down.png" alt="D-pad up/down" width="25" height="25"> Move · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-b.png" alt="Xbox B" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-circle.png" alt="PlayStation Circle" width="25" height="25"> Back · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/dpad-left-right.png" alt="D-pad left/right" width="25" height="25"> Collapse or expand import and export groups
 
 **Mouse** Click the profile dropdown to switch or click **Save As** to make a copy. Use the checkboxes to choose what to share.
 

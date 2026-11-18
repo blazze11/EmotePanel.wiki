@@ -1,15 +1,17 @@
 # EmotePanel Guide Book
 
-For **WoW: Forever 1.60.1**. Type `/ep help` to read the guide in game. [Download and install](https://github.com/blazze11/EmotePanel/tree/forever#get-started)
+For **EmotePanel 0.25.0** on **WoW: Forever 1.60.1**. Type `/ep help` for the in-game guide or `/ep new` for release notes. [Download and install](https://github.com/blazze11/EmotePanel/tree/forever#get-started)
 
-[Start Here](#start-here) · [Categories](#categories) · [Chat](#chat-and-emotes) · [Actions](#actions) · [Customize](#customize-the-wheel) · [Pet Wheel](#pet-wheel) · [Target Markers](#target-markers) · [Slash Commands](#slash-commands)
+[Start Here](#start-here) · [Categories](#categories) · [Chat](#chat-and-emotes) · [Actions](#actions) · [Customize](#customize-the-wheel) · [Pet Wheel](#pet-wheel) · [Target Markers](#target-markers) · [Group Pings](#group-pings) · [Profiles](#profiles) · [Slash Commands](#slash-commands)
 
-Click any screenshot to open it at full size.
+Click any screenshot to open it at full size. The screenshots show the 0.24.0 layout.
 
 ## Start Here
 
-1. Type `/ep` to open Settings. Under **General → Controller Setup**, assign a **Wheel Keybind**. Hunters and Warlocks can also assign a **Pet Keybind**.
+1. Type `/ep setup` outside combat, then press a key or controller button for the main wheel. Choose **Wheel Keybinds** on **Help → Start Here** to open General and reach the secondary slot or the **Pet Keybinds** on Hunters and Warlocks.
 2. Press your assigned keybind to open the wheel, including in combat. In **Actions** settings, add something to try, such as a potion.
+
+Use `/ep` or the minimap button to open or close Settings. The title shows the addon version and active profile. Settings returns to the same tab after combat closes it.
 
 | Action | Controller | Mouse |
 | --- | --- | --- |
@@ -36,6 +38,7 @@ When the keybind legend is hidden, toggle it with <img src="https://raw.githubus
 | Commands | Backpack, Roll, Ready Check, and custom commands |
 | Game Panels | World Map, Quest Log, and Spellbook outside combat |
 | Target Marker | Raid markers such as Skull, Cross, and Star |
+| Ping System | Group pings for your target or yourself |
 | Player Interactions | Inspect, Trade, Follow, and group invites |
 
 **Emotes** and **Voiced Emotes** are off by default on the Category Wheel. Open **Settings → Categories** to swap one in. The Category Wheel has room for eight shortcuts.
@@ -63,7 +66,7 @@ For a single list of pages, go to **Settings → Categories** and uncheck **Open
 
 ## Actions
 
-In **Settings → Actions**, check a spell, item, or macro to add it. Tracked quest items and temporary abilities can appear automatically. With ConsolePort, you can also add spells and items from their **Options** menus.
+In **Settings → Actions**, check a spell, item, macro, mount, companion pet, or toy to add it. Tracked quest items and temporary abilities can appear automatically. With ConsolePort, you can also add spells and items from their **Options** menus. Use mounts and companion pets outside combat. Spell icons show when you need more mana or another resource.
 
 **Controller** <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-lb.png" alt="Xbox LB" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-l1.png" alt="PlayStation L1" width="25" height="25"> Open Actions from Categories · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-a.png" alt="Xbox A" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-cross.png" alt="PlayStation Cross" width="25" height="25"> Use the highlighted action
 
@@ -117,20 +120,47 @@ Open **Target Marker** from Categories or Commands. Clear Mark clears your targe
 <a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/02-target-marker-wheel.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/02-target-marker-wheel.png" alt="Target Marker Wheel showing all eight markers and the Clear Mark icon in the center" width="176" height="260"></a>
 </p>
 
+## Group Pings
+
+Enable **Ping System** in Categories, then highlight a ping such as **On My Way**. Use the assigned wheel keybind in combat.
+
+**Controller** A/Cross pings your target. Y/Triangle pings yourself. B/Circle closes the wheel.
+
+**Mouse** Left-click pings your target. Middle-click pings yourself. Right-click the center to close.
+
+## Profiles
+
+Open **Profiles** in Settings or type `/ep profiles`. Your character gets a full-name profile, and upgrades keep your existing setup. Changes save to the active profile. **Default** contains the fresh-install settings. Edits to Default create a character copy.
+
+- **Save As** makes an independent copy of your current setup and selects it.
+- Use the dropdown to switch profiles. Review occupied WoW keys before confirming a change.
+- **Export** lets you choose settings and entries to share. **Import** previews the selection before creating a named profile. Unchecked settings use defaults in the imported profile.
+- **Reset to Defaults** restores addon defaults for the active profile. Your other profiles and assigned WoW keys stay available.
+
+**Controller** Press A/Cross to open the dropdown, move with the D-pad, and press A/Cross to select. B/Circle backs out. Use D-pad left and right to collapse and expand import or export groups.
+
+**Mouse** Click the profile dropdown to switch or click **Save As** to make a copy. Use the checkboxes to choose what to share.
+
 ## Slash Commands
 
 | Command | Opens or does |
 | --- | --- |
-| `/ep`, `/ep config`, `/emotepanel` | Settings |
+| `/ep`, `/emotepanel` | Open or close Settings |
+| `/ep config` | Open General |
+| `/ep setup` | Assign the primary main wheel key |
 | `/ep actions` | Actions picker |
 | `/ep list` | Entries on Favorites |
 | `/ep categories` | Category Wheel settings |
+| `/ep profiles` | Profiles and sharing |
 | `/ep help`, `/ep scroll` | In-game guide |
-| `/ep reset` | Confirm a reset of entry icons, names, and text |
+| `/ep new` | In-game changelog |
+| `/ep reset` | Confirm a reset of the active profile, then open General |
 | `/ep debug`, `/ep debug on`, `/ep debug off` | Check or change combat diagnostics |
 
 <p>
 <a href="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/14-help-slash-commands.png"><img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/screenshots/14-help-slash-commands.png" alt="Slash Commands page of the in-game guide" width="251" height="260"></a>
 </p>
+
+Use WoW's Game Menu keybind to reach Edit Mode. Opening Game Menu closes the wheels.
 
 Controller artwork is from World of Warcraft’s in-game controller atlases.

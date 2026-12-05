@@ -1,6 +1,6 @@
 # EmotePanel Guide Book
 
-For **EmotePanel 0.25.0** on **WoW: Forever 1.60.1**. Type `/ep help` for the in-game guide or `/ep new` for release notes. [Download and install](https://github.com/blazze11/EmotePanel/tree/forever#get-started)
+For **EmotePanel 0.27.0** on **WoW: Forever 1.60.1**. Type `/ep help` for the in-game guide or `/ep new` for release notes. [Download and install](https://github.com/blazze11/EmotePanel/tree/forever#get-started)
 
 [Start Here](#start-here) · [Categories](#categories) · [Chat](#chat-and-emotes) · [Actions](#actions) · [Customize](#customize-the-wheel) · [Pet Wheel](#pet-wheel) · [Target Markers](#target-markers) · [Group Pings](#group-pings) · [Profiles](#profiles) · [Slash Commands](#slash-commands)
 
@@ -68,6 +68,9 @@ For a single list of pages, go to **Settings → Categories** and uncheck **Open
 
 In **Settings → Actions**, check a spell, item, macro, mount, companion pet, or toy to add it. Tracked quest items and temporary abilities can appear automatically. With ConsolePort, you can also add spells and items from their **Options** menus. Use mounts and companion pets outside combat. Spell icons show when you need more mana or another resource.
 
+- **Items** includes weapons, trinkets, and other gear in your bags and equipped slots. Select gear on the wheel to equip it in the slot WoW chooses. Selecting equipped gear with a **Use** effect activates it. WoW applies its usual gear swap restrictions.
+- Under **Abilities**, use **Upgrade to Highest Ranks** below the rank filter after learning new ranks. With a controller, move down to the button and select it. Moving down to the source row starts on **Abilities**.
+
 **Controller** <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-lb.png" alt="Xbox LB" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-l1.png" alt="PlayStation L1" width="25" height="25"> Open Actions from Categories · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-a.png" alt="Xbox A" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-cross.png" alt="PlayStation Cross" width="25" height="25"> Use the highlighted action
 
 **Mouse** Scroll up from Categories, then click the action.
@@ -80,6 +83,10 @@ In **Settings → Actions**, check a spell, item, macro, mount, companion pet, o
 ## Customize the wheel
 
 In **Entries**, choose a section. Use **Up** and **Down** to reorder an entry. Uncheck it to hide it. Open the editor to change the icon or add it to Favorites.
+
+- **Entries → Reset All Entry Overrides** restores the original wheel icons, names, and text on the active profile.
+- **Customization → Wheel size and position → Wheel Scale** resizes both wheels.
+- **Customization → Display and feedback** lets you choose red or your class color for the combat glow. The glow fades when combat ends. You can keep using the open wheel.
 
 **Controller** <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/xbox-y.png" alt="Xbox Y" width="25" height="25"> <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/ps-triangle.png" alt="PlayStation Triangle" width="25" height="25"> Edit · <img src="https://raw.githubusercontent.com/wiki/blazze11/EmotePanel/glyphs/dpad-left-right.png" alt="D-pad left/right" width="25" height="25"> Move a focused entry
 

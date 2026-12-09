@@ -33,7 +33,7 @@ When the keybind legend is hidden, toggle it with <img src="https://raw.githubus
 | Category | What you'll find |
 | --- | --- |
 | Favorites | Shortcuts you save, such as Wave or Backpack |
-| Professions | Learned professions such as Cooking and Fishing |
+| Professions | Crafting windows and learned actions such as Fishing, Find Herbs, and Disenchant. |
 | Say Chat and Party Chat | Quick messages for nearby players or your group |
 | Commands | Backpack, Roll, Ready Check, and custom commands |
 | Game Panels | World Map, Quest Log, and Spellbook outside combat |
